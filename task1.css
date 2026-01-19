@@ -1,0 +1,13 @@
+h1{
+    text-align: center;
+    color:blueviolet;
+}
+
+@media screen and (max-width:600px){
+    h1{
+    text-align: center;
+    color:rgb(43, 226, 89);
+}
+
+
+}

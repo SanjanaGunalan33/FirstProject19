@@ -1,0 +1,13 @@
+.profile {
+    width: 270px;
+    padding: 20px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+}
+
+.pic{
+    border-radius: 50%;
+
+}

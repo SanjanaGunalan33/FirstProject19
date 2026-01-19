@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add</title>
+</head>
+<body>
+    <input type="text" placeholder="fname" id="input1">
+    <input type="text" placeholder="Lname" id="input2">
+    <input type="text" placeholder="Uname" id="input3">
+    <input type="text" placeholder="pass" id="input4">
+    <button onclick="submit()">submit</button>
+
+    <script>
+        function handleSubmit() {
+    let fname = document.getElementById("input1").value;
+    let lname = document.getElementById("input2").value;
+    let uname = document.getElementById("input3").value;
+    let pass  = document.getElementById("input4").value;
+
+    if (fname === "" || lname === "" || uname === "" || pass === "") {
+        alert("Login Failed");
+    } 
+    else {
+        localStorage.setItem("username", uname);
+        localStorage.setItem("password", pass);
+    setTimeout(() => {
+            window.location.href = "login.html";
+        }, 500);
+    }
+}
+    </script>
+</body>
+</html>
